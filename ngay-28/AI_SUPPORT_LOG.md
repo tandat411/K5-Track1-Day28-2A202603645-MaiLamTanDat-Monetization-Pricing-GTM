@@ -1,7 +1,8 @@
 # Nhật ký hỗ trợ AI
 
-Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **Từ chối** hay **Một phần**, và vì sao. Mọi con số AI đưa ra, đối chiếu lại bằng công thức trong Sheet; phép tính nào lệch thì ghi vào đây. Không trừ điểm vì dùng AI nhiều, chỉ trừ khi khai thiếu hoặc chép nguyên văn AI mà không kiểm. Xem [ví dụ](../docs/08-tram-6-one-pager-va-nop.md#ai-log).
-
 | Prompt | AI nói | Quyết định | Vì sao |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Kiểm tra mẫu số tính chi phí mỗi job (Trạm 3) | Phải chia tổng chi phí tháng cho 2.100 cuộc hội thoại hoàn thành thay vì 3.000 cuộc thử; nếu chia nhầm cho 3.000 cuộc sẽ làm chi phí đơn vị bị thấp hơn 30,0% (1.274đ so với 1.821đ). | Chấp nhận | Đã kiểm tra bằng công thức ở tab `cost` (`B38/B8` so với `B38/B6`) và ô tự kiểm `cost!B51` báo Đạt. |
+| So sánh biến thể HITL A và B cho Bài A (Trạm 3) | Đề xuất xem xét nhận trọn gói cả 900 ca chuyển người (biến thể B) để bán giá cao hơn theo kết quả. | Từ chối | Khi kiểm tra trên Excel (`cost!B36`), nhận 900 ca chuyển người tốn thêm 5.400.000đ/tháng, đẩy tổng chi phí lên 9.223.392đ và giá sàn 3× lên 13.176đ/job (vượt trần lương 2 tư vấn viên ca tối). Chọn biến thể A. |
+| Tìm 2 sản phẩm thật để đối chiếu value metric (Trạm 2) | Gợi ý Intercom Fin AI Agent tính 0,99 USD/resolution và Tidio Lyro AI tính theo gói hội thoại/tháng (từ 39 USD cho 50 hội thoại). | Chấp nhận | Đã mở kiểm tra trực tiếp trên trang giá chính thức `intercom.com/pricing` và `tidio.com/pricing` ngày 15/12/2026 trước khi đưa vào `2-value-metric.md`. |
+| Đánh giá kênh Sales-led so với Partner-led ở mức doanh thu 12.180.000đ/tháng (Trạm 4) | Ngân sách CAC 12 tháng là 100,3 triệu (gấp 4,0 lần chi phí sale 25 triệu) nên vẫn có thể chạy đội sale trực tiếp ngay từ tháng đầu. | Một phần | Đúng là CAC 12 tháng đủ bù 25 triệu, nhưng doanh thu 468,5 USD/tháng nằm trong vùng chết (50–1.000 USD) nên mất hơn 3 tháng lãi gộp mới thu hồi vốn sale; chọn Partner-led qua EduManager (biên sau chia 55,2%) cho 90 ngày đầu. |

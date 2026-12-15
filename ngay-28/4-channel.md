@@ -4,49 +4,41 @@ Cách làm: [docs/06](../docs/06-tram-4-gap-khach-o-dau.md). Giữ nguyên các 
 
 ## Pain moment
 
-Đủ 3 phần. Đạt: "23h, lập trình viên vừa đẩy code, không ai review. Họ đang ở GitHub." Chưa đạt: "khi khách cần hỗ trợ".
-
 | Phần | Của bạn |
 |---|---|
-| Mấy giờ | <!-- TODO --> |
-| Khách đang làm gì | <!-- TODO --> |
-| Đang nhìn vào app, kênh nào | <!-- TODO --> |
+| Mấy giờ | 20h30–22h30 tối các ngày trong tuần hoặc sáng cuối tuần |
+| Khách đang làm gì | Phụ huynh vừa đi làm về nên nhắn tin hỏi học phí, lịch khai giảng và đặt lịch học thử dồn dập; tư vấn viên trực ca tối không trả lời kịp hoặc trung tâm phải trả lương tăng ca mà vẫn sót tin nhắn. |
+| Đang nhìn vào app, kênh nào | Phụ huynh nhắn qua Zalo OA hoặc Messenger fanpage; quản lý trung tâm theo dõi danh sách học viên tiềm năng và lịch lớp trên phần mềm quản lý trung tâm EduManager. |
 
 ## Điểm nhúng
 
-- Sản phẩm nằm ở: <!-- TODO: một số hotline, một Zalo OA, một app trong marketplace, một plugin… Website riêng thì phải chứng minh khách mở nó đúng lúc đau -->
+- Sản phẩm nằm ở: Tích hợp trực tiếp vào Zalo OA và Messenger fanpage của trung tâm, đồng bộ lịch học thử thẳng về phần mềm quản lý EduManager (không qua website riêng).
 
 ## Tiền nuôi kênh
 
-Chép từ tab `channel`. Giữ nguyên chữ ở cột "Con số".
-
 | Con số | Giá trị | Ở đâu trong file |
 |---|---|---|
-| Doanh thu một khách mỗi tháng | <!-- Điền --> | channel, B13 |
-| Doanh thu một khách mỗi tháng (USD) | <!-- Điền --> | channel, B14 |
-| Ngân sách CAC | <!-- Điền --> | channel, B16 |
-| Chi phí thật để có một khách bằng người đi bán | <!-- Điền --> | channel, B6 |
-| Ngân sách CAC ÷ chi phí thật (lần) | <!-- Điền --> | channel, B17 |
-| Biên lãi gộp nếu chia doanh thu cho đối tác | <!-- Điền --> | channel, B18 |
+| Doanh thu một khách mỗi tháng | 12.180.000 đ | channel, B13 |
+| Doanh thu một khách mỗi tháng (USD) | 468,5 USD | channel, B14 |
+| Ngân sách CAC | 100.279.296 đ | channel, B16 |
+| Chi phí thật để có một khách bằng người đi bán | 25.000.000 đ | channel, B6 |
+| Ngân sách CAC ÷ chi phí thật (lần) | 4,0 lần | channel, B17 |
+| Biên lãi gộp nếu chia doanh thu cho đối tác | 55,2% | channel, B18 |
 
-- Kết luận vùng chết: <!-- TODO: doanh thu một khách có rơi vào khoảng 50–1.000 USD/tháng không; nghĩa là gì với cách bán -->
+- Kết luận vùng chết: Doanh thu 468,5 USD/tháng nằm đúng trong vùng chết (50–1.000 USD/tháng): tuy ngân sách CAC 12 tháng gấp 4,0 lần chi phí bán trực tiếp 25.000.000đ, nhưng nếu tự nuôi đội sale đi gặp từng trung tâm thì mất hơn 3 tháng lãi gộp mới thu hồi vốn bán hàng và khó mở rộng nhanh; chọn đi qua đối tác sẽ giảm được chi phí tìm khách ban đầu.
 
 ## Kênh 90 ngày
 
-Đúng 1 kênh.
-
-- Kênh: <!-- TODO: đúng một trong PLG / Sales-led / Partner-led, khớp channel!B10 -->
-- Lý do bằng số: <!-- TODO: nối với doanh thu một khách, ngân sách CAC, pain moment -->
-- Tên công ty đối tác: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
-- Đối tác được gì ngoài hoa hồng: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
-- Nếu họ bỏ mình ngày mai, họ mất gì: <!-- Partner-led: bắt buộc. Kênh khác: ghi "Không áp dụng" -->
+- Kênh: Partner-led
+- Lý do bằng số: Doanh thu mỗi trung tâm chỉ đạt 468,5 USD/tháng (vùng chết), không đủ lợi nhuận ngắn hạn để tự nuôi đội sale tốn 25.000.000đ/khách; khi đi qua EduManager với mức chia 30% doanh thu, biên lãi gộp vẫn giữ được 55,2% (trên mức 50%) và tiếp cận ngay tệp 1.200 trung tâm đã cài sẵn lịch học trên hệ thống.
+- Tên công ty đối tác: EduManager
+- Đối tác được gì ngoài hoa hồng: Có thêm tính năng trợ lý AI trực tin nhắn và đặt lịch học thử tự động ngay trong hệ thống, giúp giữ chân 1.200 trung tâm đang dùng phần mềm và tăng lý do bán gói cao cấp.
+- Nếu họ bỏ mình ngày mai, họ mất gì: Mất một tính năng tự động hóa đang mang lại thêm lịch học thử ban đêm cho khách hàng của họ, đồng thời mất nguồn doanh thu chia sẻ định kỳ hằng tháng khoảng 3.654.000đ/trung tâm.
 
 ## Kế hoạch 90 ngày
 
-Ba chặng. Mỗi chặng có số và có người chịu trách nhiệm. Tháng 1 là học, chưa phải scale.
-
 | Chặng | Mục tiêu bằng số | Người chịu trách nhiệm | Làm gì, thu dữ liệu hay chỉ số gì |
 |---|---|---|---|
-| Tháng 1 · học sâu với ít khách, làm tận tay | <!-- TODO: bao nhiêu khách --> | <!-- TODO: ai đi gặp --> | <!-- TODO: thu dữ liệu gì --> |
-| Tháng 2–3 · nhân rộng qua kênh đã chọn | <!-- TODO --> | <!-- TODO --> | <!-- TODO: cơ chế nào, chỉ số nào (nối đèn báo sớm Day 27) --> |
-| Tháng 4 trở đi · chỉ mở rộng sau khi thắng rõ một ngách | <!-- TODO --> | <!-- TODO --> | <!-- TODO: điều kiện để mở rộng --> |
+| Tháng 1 · học sâu với ít khách, làm tận tay | Chốt thử nghiệm 3 trung tâm do EduManager giới thiệu | Mai Lâm Tấn Đạt (trực tiếp làm việc cùng đầu mối kỹ thuật EduManager) | Cài đặt tận tay vào Zalo OA và lịch EduManager, theo dõi trực tiếp từng hội thoại để đo containment thực tế, tỷ lệ lỗi và chi phí token thật mỗi cuộc. |
+| Tháng 2–3 · nhân rộng qua kênh đã chọn | Đạt 15 trung tâm trả phí qua EduManager | Mai Lâm Tấn Đạt và trưởng nhóm đối tác EduManager | Chuẩn hóa gói cài đặt 1 chạm từ màn hình EduManager; theo dõi chỉ số kích hoạt trong 14 ngày đầu, thời gian tới cuộc gọi/tin nhắn thật đầu tiên và containment từng trung tâm. |
+| Tháng 4 trở đi · chỉ mở rộng sau khi thắng rõ một ngách | Đạt 40 trung tâm hoạt động ổn định | Mai Lâm Tấn Đạt | Chỉ mở rộng sang đối tác phần mềm khác sau khi đạt đủ 3 điều kiện: containment thực tế ≥ 65%, biên sau chia đối tác ≥ 52% và tỷ lệ trung tâm hủy sau 60 ngày < 10%. |

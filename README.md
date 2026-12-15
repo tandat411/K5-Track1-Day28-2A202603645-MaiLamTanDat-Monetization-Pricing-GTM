@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Mai Lâm Tấn Đạt
+- Mã học viên: 2A202603645
+- Lớp: K5-Track1-H201
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh duyệt chi từ túi nhân sự (so với 18 triệu/tháng lương 2 tư vấn viên ca tối) và trả 5.800đ cho mỗi cuộc hội thoại tư vấn AI tự trả lời xong không cần chuyển người.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có lãi, chi phí mỗi hội thoại hoàn thành là 1.821đ (gồm đủ API có cache, 8% retry, hạ tầng và QA nội bộ), giá bán 5.800đ cho biên lãi gộp 68,6% và ngưỡng sống còn containment là 54,9% (thấp hơn mức eval 70,0% hiện tại).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Tiếp cận 1.200 trung tâm qua đối tác phần mềm EduManager (biên sau chia 30% vẫn đạt 55,2%) gắn thẳng vào Zalo OA/fanpage lúc phụ huynh nhắn buổi tối; trung tâm tin nhờ AI chỉ trả lời từ dữ liệu đã duyệt, không dùng dữ liệu để huấn luyện mô hình chung và luôn có nút ngắt tức thì.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Trân (bạn cùng lớp)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Không có câu hỏi lại (đọc 2 phút trả lời đủ cả 3 ý) | Giữ nguyên bản ONE-PAGER hiện tại, không cần chỉnh sửa thêm |
